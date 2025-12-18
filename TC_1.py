@@ -44,4 +44,4 @@ driver.find_element(By.CSS_SELECTOR, "button[data-qa='create-account']").click()
 
 time.sleep(10)    
 
-#acc del is visible manualy !!!!!
+
